@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>法華心籤 - 七喻小書</title>
+  <meta name="description" content="透過法華七喻的寓言故事，探索人生的大智慧">
+  <meta name="theme-color" content="#5a3825">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="法華心籤">
+  <link rel="manifest" href="manifest.json">
+  <link rel="apple-touch-icon" href="icon-192.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="app">
+    <!-- 首頁 -->
+    <section id="page-home" class="page active">
+      <div class="home-container">
+        <h1 class="title">法華心籤</h1>
+        <p class="subtitle">七喻小書</p>
+        <div class="divider"></div>
+        <p class="tagline">抽心籤 聽故事</p>
+        <p class="description">
+          親手摺一份七喻小古書，抽取一張專屬你的「心籤」，<br>
+          透過「法華七喻」的寓言故事，<br>
+          探索人生的大智慧，找尋你的自性寶珠。
+        </p>
+        <button id="btn-start" class="btn-primary">開始抽籤</button>
+      </div>
+    </section>
+
+    <!-- 問卷頁 -->
+    <section id="page-quiz" class="page">
+      <div class="quiz-container">
+        <div class="progress-bar">
+          <div id="progress-fill" class="progress-fill"></div>
+        </div>
+        <p id="progress-text" class="progress-text">第 1 / 7 題</p>
+        <div id="question-area">
+          <h2 id="question-text" class="question-text"></h2>
+          <div id="options" class="options"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 過場動畫 -->
+    <section id="page-loading" class="page">
+      <div class="loading-container">
+        <div class="incense-animation">
+          <div class="incense-stick"></div>
+          <div class="smoke">
+            <div class="smoke-particle"></div>
+            <div class="smoke-particle"></div>
+            <div class="smoke-particle"></div>
+          </div>
+        </div>
+        <p class="loading-text">心籤浮現中...</p>
+      </div>
+    </section>
+
+    <!-- 結果頁 -->
+    <section id="page-result" class="page">
+      <div class="result-container">
+        <div class="result-card">
+          <div id="result-icon" class="result-icon"></div>
+          <h2 id="result-name" class="result-name"></h2>
+          <p id="result-chapter" class="result-chapter"></p>
+          <div class="result-keywords" id="result-keywords"></div>
+
+          <div class="result-section">
+            <h3>經文</h3>
+            <blockquote id="result-sutra" class="sutra-text"></blockquote>
+            <p id="result-sutra-source" class="sutra-source"></p>
+          </div>
+
+          <div class="result-section">
+            <h3>故事</h3>
+            <p id="result-story" class="story-text"></p>
+          </div>
+
+          <div class="result-section">
+            <h3>你的心籤</h3>
+            <p id="result-meaning" class="meaning-text"></p>
+          </div>
+
+          <div class="result-section">
+            <h3>給你的話</h3>
+            <p id="result-advice" class="advice-text"></p>
+          </div>
+        </div>
+
+        <button id="btn-restart" class="btn-secondary">再抽一次</button>
+      </div>
+    </section>
+  </div>
+
+  <script src="questions.js"></script>
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

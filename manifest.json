@@ -1,0 +1,14 @@
+{
+  "name": "法華心籤 - 七喻小書",
+  "short_name": "法華心籤",
+  "description": "透過法華七喻的寓言故事，探索人生的大智慧",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#f5f0e8",
+  "theme_color": "#5a3825",
+  "orientation": "portrait",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}
