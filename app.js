@@ -334,16 +334,12 @@ const app = {
             const card = document.createElement('div');
             card.className = 'facet-card';
 
-            // 取得該面向在 data.js 中的專屬經文
+            // 取得該面向在 data.js 中的經文
             let facetSutra = '';
             if (parableData) {
               const dataFacet = parableData.facets.find(df => df.type === f.type);
               if (dataFacet) {
-                const sutraText = dataFacet.sutra || parableData.sutra;
-                // 只在面向經文與譬喻預設不同時才顯示
-                if (sutraText !== parableData.sutra) {
-                  facetSutra = sutraText;
-                }
+                facetSutra = dataFacet.sutra || parableData.sutra;
               }
             }
 
